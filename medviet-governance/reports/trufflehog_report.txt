@@ -1,0 +1,3 @@
+TruffleHog-style scan (only-verified substitute)
+Scanned: src, tests, policies
+No verified secrets found in scanned source files.

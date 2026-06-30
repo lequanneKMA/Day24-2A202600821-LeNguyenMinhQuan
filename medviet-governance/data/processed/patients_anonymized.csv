@@ -1,0 +1,210 @@
+patient_id,ho_ten,cccd,ngay_sinh,so_dien_thoai,email,dia_chi,benh,ket_qua_xet_nghiem,bac_si_phu_trach,ngay_kham
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,Bà Thảo Vũ,666588107041,05/09/1945,0314554992,ntran@example.net,"338 Nam Mai, 895667",Tim mạch,6.65,Minh Lê,28/01/2026
+1a2a73ed-562b-4f79-8374-59eef50bea63,Phương Phạm,644043735851,12/09/1961,0579788087,vujohn@example.net,"849 Hưng Hoàng, 183667",Tiểu đường,10.37,Bà Linh Bùi,23/03/2026
+5ec42e08-29a3-42e9-9d65-a441d58842de,Châu Trần,527121359225,17/12/1979,0564541991,john99@example.com,"5 Khoa Đặng, 169403",Huyết áp cao,6.92,Hà Hữu Nguyễn,13/03/2026
+24933b83-7577-40a9-a491-f0b2ea1fca65,Bà Hà Đặng,882792403226,17/11/1989,0798731059,jane69@example.com,"7 Lan Nguyễn, 166613",Tim mạch,10.24,Quý ông Khoa Mai,15/02/2026
+02f06b90-f143-462f-9c5c-0eed8da0365b,Bà Thảo Hoàng,852676144008,23/04/1990,0500612143,janedang@example.net,"2 Quý cô Xuân Phạm, 916449",Huyết áp cao,7.77,Quang Vũ,29/03/2026
+e0f3eab0-5cec-4eb5-add9-68311ca35cfb,Ngọc Đặng,297887365296,28/01/1953,0908997307,jane08@example.com,"Chị Nhật Phạm
+89 Chị Nhật Phạm, 847581",Khỏe mạnh,7.87,Phúc Phạm,20/03/2026
+3f76be1d-1efa-4197-b394-988f847fd9b4,Quý ông Tú Dương,072876144310,10/06/1978,0545187556,ydang@example.org,"105 Ông Tú Bùi, 238739",Khỏe mạnh,9.15,Dũng Xuân Phạm,04/02/2026
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,Bảo Xuân Lê,400434337103,25/08/1984,0932188349,lejane@example.net,"338 Hưng Vũ, 179046",Huyết áp cao,4.78,Hưng Mai Dương,31/05/2026
+c0e9ab30-ed26-42e9-97e0-11b7f8102383,An Trần,230805030678,19/08/1970,0887808978,johnduong@example.org,"74 Bảo Đức Nguyễn, 161324",Khỏe mạnh,4.03,Lan Dương,11/01/2026
+eb5cf467-80ba-4d64-ba0e-cfea958ca9ba,Châu Văn Vũ,288491283554,23/08/1997,0985959464,maijohn@example.org,"939 Hà Bảo Dương, 802258",Tiểu đường,5.43,Kim Phạm,24/01/2026
+50f0fd0a-750c-4b75-8ccc-9bc2a53f8a28,Chị Hà Mai,174429220142,02/11/1980,0818188139,aduong@example.net,"354 Bà Duyên Đặng, 377312",Khỏe mạnh,7.99,Hạnh Phú Trần,28/01/2026
+b7b56ea7-35eb-432d-9ad6-20ab48212ddb,Bác Khoa Trần,146046608688,27/02/1971,0711589728,janeduong@example.org,"427 Hải Quang Bùi, 137778",Tim mạch,11.93,An Mai,23/01/2026
+eededb07-e623-4689-9d59-cd2a4eea04e7,Chị Ngọc Nguyễn,148269898251,30/10/1950,0891348700,janepham@example.com,"2 Kim Hải Nguyễn, 872343",Huyết áp cao,4.54,Hưng Đặng,29/01/2026
+df465290-61ee-411a-9bac-27a7b386f7a4,Chị Ánh Mai,516063275039,24/09/1951,0716275615,john42@example.org,"54 Bác Vũ Phạm, 220944",Huyết áp cao,9.79,Khoa Văn Vũ,23/06/2026
+98b8e4cc-1bc0-44fc-89cb-394243f59a85,Cô Hương Nguyễn,535059118726,30/09/1979,0392488700,janehoang@example.org,"883 Chị Khoa Trần, 989208",Tim mạch,4.93,Nhật Đức Hoàng,02/04/2026
+6703b636-5380-4904-a88c-7015aab97e49,Minh Dương,052402575559,01/07/1949,0793877452,jane47@example.com,"43 Nam Hữu Mai, 808446",Huyết áp cao,4.94,Nhật Lê,29/04/2026
+a2086977-a9f2-4336-83f4-a9a948a639d0,Hạnh Đặng,245855818904,22/11/1951,0799337300,lejohn@example.com,"1 Bác Nam Bùi, 355836",Tim mạch,5.08,Bác Tùng Hoàng,09/02/2026
+8498e113-b227-462c-b53d-4330cdda24ba,Cô Bảo Dương,678691052068,21/06/2002,0946787054,john24@example.com,"98 Nhật Bùi, 888295",Khỏe mạnh,10.09,Anh Khoa Hoàng,29/03/2026
+13d5f2f7-709b-4d97-864c-04af3d3f3799,Quý cô Duyên Lê,168760264762,05/01/1960,0833123283,janele@example.org,"3 Minh Hoàng, 165290",Huyết áp cao,11.94,Quý cô Thành Nguyễn,20/06/2026
+c3fe0183-e172-4725-9b52-ca5805000bc6,Cô Bảo Nguyễn,068179715659,17/04/1957,0563423090,dvu@example.net,"34 Minh Bùi, 812131",Tiểu đường,6.73,Thành Nguyễn,15/06/2026
+06e745f9-88bc-439c-9f4c-3b79fb10987f,Quang Trần,800342801907,01/06/1982,0950114489,john32@example.com,"755 Duyên Đặng, 120324",Huyết áp cao,8.62,Tú Văn Hoàng,28/04/2026
+0a4e5b70-a6d9-44a3-b510-ab53c7fee39f,Trọng Bùi,526877359785,04/10/1996,0545651200,spham@example.org,"45 Chị Lâm Dương, 126925",Tiểu đường,10.69,Bác Minh Hoàng,13/03/2026
+9793b9b4-1374-4146-b2c5-bd89b70b3420,Ông Bảo Nguyễn,504162643590,26/07/1997,0398314222,john04@example.com,"850 Bà Hạnh Phạm, 968962",Huyết áp cao,3.98,Dũng Phạm,13/05/2026
+9dac6e83-4524-4ea6-a684-6099f7294951,Ngọc Bùi,039070377823,01/02/1955,0749210680,dnguyen@example.org,"9 Chị Nhật Phạm, 611233",Tiểu đường,5.38,Nhật Hữu Phạm,03/03/2026
+e14eb70d-b380-473a-989d-9d4ae15ca666,Cô Ngọc Nguyễn,685521513485,17/03/1973,0512780300,john58@example.org,"7 Phương Phạm, 825391",Khỏe mạnh,7.97,Kim Dương,08/03/2026
+6cedd15d-5800-4c02-87ea-7ff58db06746,Vũ Bảo Mai,283020498059,16/11/1957,0929185088,john70@example.net,"374 Nhật Quang Lê, 288158",Tim mạch,10.86,Bác Trung Hoàng,23/01/2026
+8da8eee4-0df5-4ac6-b96b-648a0ba6eab9,Lâm Vũ,273163649220,25/12/1942,0900940721,pduong@example.org,"047 Bà Yến Nguyễn, 760021",Khỏe mạnh,6.01,Duyên Vũ,27/05/2026
+fe716b14-15ce-4a66-8dc8-2a1ef2f9e5fa,Khoa Bùi,062031177794,03/10/1979,0771517367,ole@example.org,"99 Trung Trần, 351516",Khỏe mạnh,11.12,Hà Hải Trần,15/03/2026
+4a8ff810-784c-4f29-9804-02a2b07aa066,Hạnh Phú Hoàng,931880240680,07/02/1987,0959256479,nguyenjane@example.net,"18 Bảo Lê, 931131",Tim mạch,6.04,Anh Lê,15/06/2026
+b04d3376-77fc-4703-9fd5-a423706c5c56,Hồng Bùi,134879472545,11/01/1972,0843363647,johnduong@example.com,"5 Phương Hoàng, 142185",Huyết áp cao,5.71,Bà Phương Trần,14/06/2026
+6f962882-95d8-4980-bf37-d19c2e76128b,Quý ông Nhiên Hoàng,154023263732,21/04/1965,0394481362,jane44@example.com,"6 Bác Khoa Nguyễn, 221552",Huyết áp cao,8.69,Bà Vân Nguyễn,25/03/2026
+5c9d927d-84b8-41bb-b005-68d20de051a6,Hạnh Hữu Lê,298621524250,27/12/1954,0969846874,ypham@example.org,"9 Yến Vũ, 982277",Tim mạch,5.58,Minh Tấn Nguyễn,27/04/2026
+b77350ca-eec2-49dc-bf95-897c276aa6ce,Quang Phú Mai,086715374417,28/10/1965,0825528819,dangjohn@example.com,"982 Phương Hữu Vũ, 396578",Tiểu đường,8.89,Minh Trí Phạm,29/06/2026
+7250ee18-260a-4962-9d81-b7f57d5911c6,Bà Khoa Phạm,777388579222,09/03/1991,0939660627,lvu@example.org,"Hoàng Phú Bùi
+76 Hoàng Phú Bùi, 138817",Tim mạch,5.73,Hạnh Đặng,18/01/2026
+b8f21423-03ed-41f8-b4f9-3d17e912b4bf,Thành Phú Nguyễn,535309892689,15/12/1940,0309450618,johnle@example.org,"8 Trung Mai Dương, 817644",Huyết áp cao,6.07,Bà Ánh Mai,20/03/2026
+b4323070-a23d-4c2f-82a7-96891933918c,Vân Bùi,947284642068,26/02/1986,0367242260,apham@example.org,"23 Khoa Đức Trần, 501126",Tim mạch,4.72,Hạnh Nguyễn,26/01/2026
+75a66981-4104-48b5-a34d-b7c5760debbb,Khoa Lê,993554473380,13/04/2001,0757707169,john74@example.net,"JanePhường
+43 Thành Dương, 348728",Tim mạch,4.6,Cô Nhật Đặng,23/02/2026
+fa5a91ca-059d-455d-8b94-3e30b303f438,Ông Huy Vũ,324313006608,24/08/1998,0757917964,jane13@example.org,"5 Duyên Lê, 926918",Huyết áp cao,9.1,Bác Phúc Dương,12/05/2026
+53a3dd5a-4b8c-4bdc-a8dd-5e5a1712fb16,Bà Hải Hoàng,742243136211,28/11/1992,0964853529,janebui@example.org,"Hưng Nguyễn
+236 Hưng Nguyễn, 114594",Tiểu đường,5.51,Kim Tấn Vũ,23/03/2026
+431d029f-ac1e-46d8-bfbf-397bac3e7b0d,Nhật Hoàng,652408945397,03/10/1984,0349393221,john34@example.com,"1 Anh Dũng Nguyễn, 419149",Tiểu đường,9.6,Chi Hoàng,09/06/2026
+5efa9c5b-7421-4f46-a37e-4b0122bae10e,Anh Quang Lê,931420586473,21/04/1983,0778921633,jane52@example.org,"773 Bà Ngọc Hoàng, 389282",Khỏe mạnh,11.45,Hoàng Tấn Bùi,17/01/2026
+98de8ebb-a3b5-4ece-a446-be72364c911a,Bà Vân Vũ,731844755878,10/04/1953,0320841129,jane50@example.com,"529 Quý cô Phương Phạm, 793169",Tim mạch,11.22,Chị Lan Mai,06/03/2026
+52e2afd9-96bf-40ab-bce9-15e7c9d6a63b,Phương Trần,898576161006,27/04/1939,0741312313,hoangjohn@example.net,"89 Quý cô Hương Nguyễn, 132663",Huyết áp cao,7.35,Chị Thảo Hoàng,18/03/2026
+e8e22743-b65f-4ea9-bd82-42641ba362e7,Phương Bùi,724924119324,25/11/1979,0891874082,ndang@example.com,"98 Quý cô Vân Mai, 573489",Huyết áp cao,10.4,Khoa Trần,13/03/2026
+6d4067f4-5003-4b35-9857-8bafbac7e2b9,Minh Bảo Hoàng,689440696357,19/08/1985,0362008350,lejohn@example.org,"5 Phương Phạm, 886730",Tiểu đường,9.83,Bác Vũ Mai,19/04/2026
+81e5c9f6-93f2-47cc-9a85-910d5a057c11,Bà Vân Bùi,983482068908,12/11/1951,0766339673,johnduong@example.com,"89 Cô An Đặng, 468074",Tim mạch,3.69,Bà Mai Dương,12/04/2026
+bdb025ff-2451-45a4-91d0-59b26699cd99,Tùng Phạm,071140376776,14/03/1951,0937768545,janeduong@example.org,"9 Minh Phú Lê, 564637",Khỏe mạnh,8.56,Chị Nhật Dương,19/02/2026
+585d3f86-1d23-44e6-8329-20b7c143f426,Bác Dũng Lê,773030316848,07/01/1971,0713545874,janetran@example.com,"32 Hoàng Dương, 551574",Tiểu đường,10.86,Cô Hồng Lê,07/05/2026
+ab05347f-d556-437d-8f08-81ee8011316b,Thành Thế Vũ,820927535935,04/05/1967,0522515987,janemai@example.net,"6 Bác Hưng Mai, 582446",Tim mạch,4.14,Quý cô Mai Dương,13/02/2026
+1422373f-8622-48d1-a683-e10796c044d0,Anh Quang Mai,841731490610,22/10/1959,0530776130,john01@example.net,"52 Bà Lâm Lê, 731661",Khỏe mạnh,5.3,Hoàng Mai Bảo Lê,25/03/2026
+72eb7474-9458-454e-8287-4f069050f7ef,Thành Xuân Dương,562507276804,23/06/1940,0903889118,jane65@example.com,"1 Bà Thảo Phạm, 180458",Huyết áp cao,5.84,Hạnh Nguyễn,02/04/2026
+f4488385-8de7-4d6c-9490-77c27674456f,Dương Đặng,101642136483,29/01/1983,0308637565,johnhoang@example.com,"1 Kim Phú Trần, 648141",Khỏe mạnh,6.5,Thành Phú Vũ,11/03/2026
+990f0c5b-adcc-4daf-969f-3ab3c6435300,Bảo Văn Phạm,224845153112,21/04/1940,0850947009,john85@example.net,"19 Ông Hoàng Vũ, 843266",Tim mạch,10.52,Cô Kim Mai,09/03/2026
+20b71785-d02c-40c1-9417-0a17caaa5bbe,Hải Xuân Nguyễn,852047636056,12/08/1972,0950538153,hdang@example.com,"33 Huy Mai Bảo Nguyễn, 908320",Tim mạch,4.25,Khoa Trần,07/06/2026
+6070b6a1-98e5-4499-a18c-6e1c9e374f7a,Quý ông Châu Vũ,461883560557,22/07/1994,0586924001,tranjane@example.net,"94 Huy Hoàng, 485709",Huyết áp cao,9.92,Phương Phạm,01/04/2026
+d11fc8c0-297c-44ff-b75d-599f6b2d5b09,Phương Bùi,850080269234,21/04/1939,0959770805,tranjane@example.com,"12 Nhật Vũ, 956375",Tiểu đường,5.17,Huy Phú Mai,10/01/2026
+62dbc850-3c5b-43a7-9fbb-f0b1808389c8,Lan Trần,355753519866,20/07/1937,0787325924,vujohn@example.net,"2 Châu Dương, 975522",Huyết áp cao,11.64,Lâm Mai Nguyễn,12/02/2026
+6b79afcc-3d0a-4f0c-8c39-4ec71f317405,Ông Dũng Bùi,351623776600,21/01/1979,0912204340,johnbui@example.com,"953 Phúc Tấn Nguyễn, 670511",Khỏe mạnh,10.35,Dũng Mai,08/01/2026
+40ef3935-5f90-4ed6-bb25-664d630aa767,Hạnh Xuân Dương,870855169715,30/08/1960,0510882842,hbui@example.org,"2 Duyên Đặng, 407696",Tiểu đường,4.14,Bà Nhật Trần,09/06/2026
+83f02dc7-4f61-4217-aef1-669450cae32d,Yến Lê,583843456281,02/03/1938,0563913293,vujane@example.com,"15 Tùng Văn Trần, 620306",Khỏe mạnh,11.83,Bà Chi Phạm,25/05/2026
+6e3c4532-1434-4f62-acac-028cba220065,Nhiên Vũ,439775331847,03/05/1941,0766862404,johnmai@example.net,"70 Duyên Phạm, 803787",Khỏe mạnh,11.05,Vũ Dương,26/01/2026
+702c1821-c804-4fb7-ad97-3b679b89e5cb,Dũng Đức Mai,468213823475,20/09/1952,0815611496,janeduong@example.org,"57 Châu Nguyễn, 392227",Tim mạch,8.68,Anh Hoàng Phạm,31/03/2026
+1e2595b8-8fc9-486b-a9dd-ebf563119aca,Quang Phú Trần,703816937162,27/02/1951,0891097676,phamjane@example.com,"715 Vũ Hải Trần, 844031",Tim mạch,6.4,Nhật Bùi,22/01/2026
+3c9abe10-238d-4f44-8ac4-d0eb3373730e,Khoa Mai,099495398200,09/04/1977,0357910229,buijohn@example.com,"67 Quý cô Bảo Lê, 588461",Huyết áp cao,5.18,Bà Xuân Bùi,19/03/2026
+d4d60735-0e2f-4958-9e43-1e06e9247069,Chị Lâm Phạm,959932145811,11/09/1957,0556439543,enguyen@example.org,"438 Vân Nguyễn, 790731",Huyết áp cao,11.61,Nhật Nguyễn,15/01/2026
+93a74792-c561-48dc-a436-4fcdf2d3f761,Phúc Bảo Trần,819950595537,26/11/1965,0539276871,wdang@example.org,"647 Quang Phạm, 587002",Tim mạch,7.28,Vân Hoàng,26/02/2026
+fcef1972-bbf4-43ce-91be-b80eb7e6a14c,Kim Đặng,938354683700,01/02/1973,0931596195,tranjane@example.com,"210 Nhật Hoàng, 856157",Tiểu đường,7.41,Khoa Đức Lê,29/06/2026
+4efc8248-e10b-4a47-bfae-b7487781321e,Ông Quang Dương,312744893633,23/05/1972,0549653717,janetran@example.com,"97 Cô Nhật Lê, 862847",Tiểu đường,11.87,Vũ Trí Nguyễn,14/03/2026
+5cce5ba9-31d4-4e09-8fd3-3afc91fdfa4f,Nhật Bùi,673327149349,21/04/1972,0300825382,hoangjohn@example.org,"5 Hà Mai, 848255",Tim mạch,11.6,Chị Kim Bùi,20/04/2026
+ee6e2e72-53f5-41dc-a3c8-afdb83f82f16,Lan Vũ,882001465520,19/06/1989,0808155110,john03@example.net,"05 Bà Kim Phạm, 597643",Khỏe mạnh,4.39,Hà Quang Trần,10/02/2026
+2ba6adb3-7afe-4114-9561-c8130d259caa,Yến Nguyễn,692612316331,17/04/1977,0361412133,john30@example.com,"36 Khoa Trần, 495129",Tim mạch,8.25,Tùng Xuân Phạm,03/03/2026
+de1e994a-c5a1-4f5c-ad05-b9125ab28d4a,Hạnh Vũ,540710952105,12/07/1949,0332951583,vujane@example.net,"37 Nhật Đặng, 701334",Huyết áp cao,9.78,Phương Lê,22/02/2026
+143b45e3-b6d1-46bb-b48f-709c49a22441,Châu Hữu Dương,591696910608,11/02/1951,0958694870,maijohn@example.com,"083 Duyên Hoàng, 595351",Khỏe mạnh,7.42,Hà Lê,01/01/2026
+286ed390-edd9-4a1a-ba58-5b278ce3e7c3,Chị Chi Lê,811452274665,25/12/1982,0736243346,dangjohn@example.com,"0 Thảo Nguyễn, 885386",Tim mạch,9.47,Phúc Thế Mai,23/02/2026
+fba57cc8-edaf-4766-9b78-0ede9a4ffc0c,Hạnh Đức Trần,572685656177,08/10/1973,0741019985,john61@example.com,"742 Hương Nguyễn, 640310",Tiểu đường,6.16,Kim Văn Hoàng,03/02/2026
+ef9240b6-52d7-4f10-ba3a-6e9623ff23d3,Bác Tùng Bùi,446229628667,07/09/1952,0969913267,hoangjohn@example.org,"5 An Phạm, 525110",Tim mạch,10.82,Huy Đặng,08/03/2026
+22319050-f515-4494-b818-cfd33889936a,Trung Trần,117692887634,08/10/1962,0770773253,buijohn@example.net,"9 Quang Vũ, 630041",Khỏe mạnh,9.55,Nhiên Đặng,03/06/2026
+3495311e-ae27-4432-9dc1-e7eb711c7673,Huy Mai Lê,945010975552,12/07/1994,0877859881,johnbui@example.org,"7 Phương Hoàng, 328486",Tim mạch,7.41,Chi Lê,04/03/2026
+0f6ce9bf-fe7e-4362-8a89-b0f0105291d3,Anh Khoa Đặng,599286598751,13/06/1956,0790579205,janehoang@example.org,"Nhật Bảo Dương
+825 Nhật Bảo Dương, 654531",Khỏe mạnh,6.42,Hạnh Hải Hoàng,26/06/2026
+8b60c511-b816-4aeb-ac6a-7c8576876c62,Phương Dương,324742700949,24/07/1953,0358446897,dangjohn@example.net,"6 Anh Quang Lê, 726822",Huyết áp cao,10.94,Ánh Đặng,14/03/2026
+c11f6bf5-379e-4467-8a2d-b2e63bfda8a6,Nam Bùi,898860344435,08/01/2008,0975742860,jane47@example.net,"428 Anh Bảo Dương, 720407",Tiểu đường,5.14,Chị Hải Lê,09/01/2026
+abdd1a8f-a4b0-4c89-b10b-ce9c582b91ee,Minh Lê,583132723935,18/04/1965,0881040872,johnnguyen@example.org,"27 Bảo Mai Bảo Trần, 313214",Tiểu đường,3.55,Cô Thành Mai,17/01/2026
+0d31812e-30c3-4756-9453-f867b97e6224,Quý cô Lâm Dương,065305857692,05/07/1979,0915171638,janebui@example.com,"03 Lâm Vũ, 678897",Khỏe mạnh,10.1,Quý ông Châu Vũ,07/04/2026
+5c11ab6d-42f5-43f5-8ef4-c34d5bf86f3c,Dũng Tấn Nguyễn,139523564451,04/02/1991,0939830877,maijohn@example.net,"2 Ánh Mai, 445888",Tiểu đường,10.79,An Vũ,31/03/2026
+566a9ce7-af52-4b94-b186-e47aa7946320,Vi Mai,210292066759,18/02/1969,0506915768,jane85@example.net,"0 Quý cô Ngọc Vũ, 342675",Huyết áp cao,9.73,Mai Mai,02/01/2026
+0f79a8a7-5f8a-44bd-b4bd-0c938177b661,Hồng Hoàng,215985544617,06/05/1974,0925490710,fduong@example.org,"862 Huy Mai Nguyễn, 380310",Tiểu đường,9.12,Phương Hoàng Mai,24/03/2026
+39d1c7ff-b27e-4442-bd7f-e9733e42df5b,Khoa Bùi,498948114764,27/04/1942,0747112276,emai@example.net,"2 Chị Ngọc Lê, 144618",Huyết áp cao,8.99,Thành Quang Mai,27/03/2026
+af36b8cc-1308-4974-ac95-b3ac0beb7c34,Ông Anh Mai,384463404863,15/07/1983,0813873105,johnduong@example.com,"429 An Hải Lê, 859340",Tim mạch,8.12,Thành Lê,10/01/2026
+1375ee90-d6b3-41e4-bb6d-ca0d6fe5040b,Bảo Thị Trần,792060426271,27/08/1937,0700989145,vujane@example.net,"29 Khoa Lê, 261712",Tim mạch,3.5,Kim Mai Trần,27/02/2026
+f165d779-0154-4950-976d-e21f1b46ebdc,Chị Lan Mai,867055786064,27/01/1991,0918330371,duongjohn@example.net,"015 Chị Thảo Hoàng, 917018",Tiểu đường,9.24,Nhật Thị Nguyễn,12/06/2026
+85671b58-926b-4fa5-be24-5fbffa698cd2,Phương Dương,824162636545,15/02/1955,0501757436,john38@example.net,"71 Hồng Nguyễn, 212168",Khỏe mạnh,3.66,Vi Dương,01/03/2026
+dcb9075e-cdd7-4460-a140-77d39ec4ea48,Cô Dương Phạm,922550045762,09/01/1995,0803203836,jane44@example.net,"52 Anh Anh Đặng, 494322",Khỏe mạnh,9.11,Quang Hoàng,21/01/2026
+ff4cc10f-979c-40cf-b326-1887905881df,Cô Vân Lê,835383538993,01/05/2004,0735242966,johnmai@example.com,"7 Mai Mai, 543681",Tim mạch,7.61,Bảo Trần,28/03/2026
+ec6a37ad-81b1-4db9-88cc-4d49669b29b8,Bác Quang Dương,935108259365,18/09/1986,0329623830,john13@example.net,"9 Bảo Xuân Đặng, 203396",Khỏe mạnh,10.12,Chị Dương Hoàng,15/05/2026
+9342a09f-b00a-464c-949c-d8d48ed8a80d,Vũ Trí Vũ,015866503880,19/04/1969,0875245707,maijane@example.com,"125 Cô Vi Nguyễn, 202365",Huyết áp cao,10.86,Cô Bảo Phạm,24/02/2026
+05c8234b-1d76-4a66-b5f5-9cb0cf685878,Hải Phú Dương,192771228078,28/02/1973,0306585759,john65@example.com,"22 Tú Trí Vũ, 104666",Tiểu đường,6.79,Chi Vũ,14/04/2026
+2fdc9992-8971-4eea-9f3a-098accac2fb5,Minh Bảo Nguyễn,671998557721,24/10/1943,0336870812,phamjohn@example.org,"1 Khoa Thị Dương, 240454",Khỏe mạnh,5.82,Quý cô Vân Vũ,22/01/2026
+82c56b21-2430-42da-b185-0eb85f90fc87,Phúc Mai Lê,489618632763,04/07/1963,0904094662,vujane@example.org,"2 Quý cô Nhật Vũ, 156215",Khỏe mạnh,8.4,Duyên Đặng,05/02/2026
+816462cb-8fc3-47d3-b6bd-80c7624a2a50,Hà Phú Lê,421493636947,03/05/1987,0301737191,john17@example.org,"04 Ánh Nguyễn, 635618",Khỏe mạnh,9.61,Ông Huy Vũ,18/02/2026
+5deaa737-fdab-4441-92c2-a9608b0901ab,Ông Tùng Dương,582982548806,18/05/1975,0991170491,johnduong@example.net,"745 Anh Đặng, 739905",Tim mạch,5.68,Chị Hạnh Phạm,27/05/2026
+59cf0b0d-91f0-447d-8f32-1333ce315937,Phương Đức Trần,171868605649,14/10/1947,0329897020,johnduong@example.com,"Thành Dương
+2 Thành Dương, 845951",Tiểu đường,8.82,Quý cô Bảo Vũ,26/01/2026
+6a0aa7d5-a0b8-4755-84ca-a5a2a1e518a2,Bảo Thị Mai,636068458591,25/11/1964,0842879314,jane51@example.com,"7 Mai Mai, 381581",Tim mạch,8.19,Nhật Trần,15/04/2026
+c9ce44bd-7c3f-4add-9a38-5db590eeb067,Kim Bùi,282337797078,16/03/1981,0702560219,maijohn@example.org,"32 Chị Hà Lê, 489906",Tim mạch,4.13,Quý ông Châu Nguyễn,11/05/2026
+a7cde143-6de2-4429-bbf0-d9c1c156e501,Quý cô Ánh Trần,383842838071,28/07/1935,0815123335,dangjane@example.com,"051 Chị Kim Đặng, 866260",Tim mạch,11.23,Khoa Trần,08/03/2026
+c601818b-61fa-41ba-a31a-e7c74c9bff5c,Khoa Trí Trần,188441585272,12/08/1976,0833068520,inguyen@example.net,"97 Kim Bùi, 550246",Tiểu đường,4.36,Tú Nguyễn,27/04/2026
+999a1d86-99db-4302-8dab-66d33f87dfc2,Lan Đặng,859979605387,29/06/1950,0742462348,ynguyen@example.com,"61 Huy Thị Dương, 505629",Tim mạch,6.08,Anh Hoàng Mai,21/06/2026
+965d744f-0445-41a8-92af-97e4c536c66e,Nhật Bảo Đặng,667561605958,30/03/1951,0790221871,tvu@example.net,"61 Tùng Phạm, 313068",Tim mạch,5.96,Kim Đặng,25/04/2026
+a4a5c736-ae59-4a52-a65b-e22bd5a386d9,Châu Hải Nguyễn,899736986543,12/10/1988,0929645944,buijane@example.org,"99 Anh Quang Lê, 111901",Tiểu đường,5.33,Nhiên Vũ,04/04/2026
+2abe1585-425e-4259-b884-16d2d28fcf68,Anh Quang Trần,657044634412,23/10/1991,0530563524,janenguyen@example.com,"9 Bà Lan Dương, 694423",Tiểu đường,7.49,Quý cô Dương Phạm,20/05/2026
+b90800f3-ac93-481a-92eb-eab0e4eec67c,Minh Tấn Hoàng,941782687109,06/09/1935,0941169079,mtran@example.com,"086 Vân Bùi, 966120",Tiểu đường,9.87,Phương Phạm,22/01/2026
+2de982f8-0d7b-4c04-a6e5-9b32ac5f12ef,Bà Xuân Phạm,153290640409,08/07/1999,0788763803,janemai@example.org,"494 Phúc Đức Đặng, 673108",Tim mạch,5.21,Hạnh Đặng,05/01/2026
+d6ee526b-a2cd-4590-98af-393c8aa2b4c9,Hải Đặng,759065407648,24/11/1990,0953957241,johnbui@example.net,"70 Bác Vũ Lê, 490586",Tim mạch,5.31,Bà Hồng Đặng,01/04/2026
+13281726-64f4-44d6-91e9-1691a3209116,Bà Linh Bùi,585366545666,11/10/1952,0300649785,zduong@example.net,"329 Hạnh Nguyễn, 526259",Tim mạch,11.94,An Tấn Hoàng,23/06/2026
+769de1e3-4eed-4124-b3b0-d6763527a5c8,Quý cô Linh Trần,494863765205,31/12/1946,0906769811,johnmai@example.net,"68 Chị Hải Mai, 682959",Tim mạch,11.43,Nhiên Tấn Đặng,25/05/2026
+0fc98d2e-030f-4be9-9f17-8f9323c97a1e,Hà Đức Lê,293851151554,01/09/1962,0308811377,john78@example.net,"721 Ngọc Bùi, 701761",Huyết áp cao,3.57,Huy Quang Dương,06/01/2026
+5a9c0679-2c3d-47e2-ad39-da75aee70ab2,Chị Nhật Phạm,780723671367,20/01/1968,0353266490,qvu@example.net,"68 Quang Thế Phạm, 539599",Tim mạch,8.68,Cô Xuân Phạm,24/05/2026
+b69f75c5-c82b-41be-a1eb-64e6fd498e20,Hải Quang Lê,812476669548,13/02/2002,0966827058,john97@example.net,"407 Hồng Dương, 352867",Huyết áp cao,4.22,Hương Vũ,18/05/2026
+d8b48ead-9360-4edf-b82b-5b86f2a32efd,Hương Mai,263610163688,05/10/1952,0337561530,jane58@example.org,"3 Vũ Phú Phạm, 158896",Khỏe mạnh,8.86,Phương Tấn Bùi,28/03/2026
+33932b6c-9d37-4fb6-aafb-3e9054ec84ce,Bà Mai Mai,255137016296,26/07/2002,0360801430,fdang@example.org,"851 Cô Thảo Trần, 243079",Tiểu đường,5.52,Thành Lê,27/04/2026
+8fddbebc-f7ff-48d4-b509-f08a2c988bca,Minh Phạm,089090750306,22/11/1957,0507092762,janebui@example.net,"0 Anh Bùi, 881549",Tiểu đường,8.34,Vũ Hoàng,26/06/2026
+f68c62e6-e2a4-4909-a2dd-22d52afaab7b,Bà Phương Hoàng,739993265199,05/02/1968,0948730070,janehoang@example.org,"0 Bảo Trần, 617033",Huyết áp cao,11.99,Cô Vi Phạm,30/05/2026
+a6a5f0ff-93fb-41d0-9d32-6d9cc9ea356a,Hà Văn Bùi,867156663139,01/11/1993,0569029024,nguyenjohn@example.org,"526 Ngọc Phạm, 132498",Huyết áp cao,8.01,Quý ông Châu Vũ,10/06/2026
+54c29d5c-19ec-4829-8db5-d4412837f418,Nhiên Trí Vũ,097288534264,15/03/1988,0329217833,john33@example.com,"050 Bà Vân Nguyễn, 126985",Tim mạch,11.07,Quý ông Tùng Mai,25/06/2026
+4ef03f80-1d91-4e39-9801-4004793bed1b,Khoa Bùi,631489610706,23/02/1942,0525034750,dangjohn@example.org,"477 Thành Mai, 800596",Khỏe mạnh,6.41,Nhật Bảo Lê,10/02/2026
+d183010f-6319-429b-973e-7bb90f9ca17b,Quý cô Thảo Phạm,046317578798,09/11/1999,0364478364,epham@example.com,"9 Lâm Dương, 232315",Tiểu đường,5.69,Chi Lê,27/06/2026
+d2938e6e-ff4d-4930-b3b0-fb536f75ee8a,Châu Trần,743184667810,05/11/1941,0787150399,janebui@example.com,"9 Cô Nhật Dương, 690016",Khỏe mạnh,5.36,Lâm Bùi,08/06/2026
+620f230b-439e-454c-a930-16eae0bda1ee,Anh Minh Mai,633090925160,07/08/1955,0595309622,lejohn@example.com,"3 Vi Bùi, 957091",Tim mạch,9.3,Xuân Dương,01/06/2026
+1924c644-af52-4666-b239-09f4dbb54645,Ngọc Vũ,157733415628,31/12/1991,0304217774,rbui@example.org,"678 Ông Châu Nguyễn, 918430",Tim mạch,5.69,Bảo Trần,07/06/2026
+3fde9814-0ec0-4d4b-9644-1a9d3362d476,Chị Dương Trần,119631971210,06/07/2002,0803130065,duongjohn@example.net,"0 Bà Xuân Bùi, 715388",Tim mạch,7.93,Bác Khoa Mai,15/05/2026
+0706fec2-48fa-4e98-9723-ecdbb0588256,Khoa Trần,233192288500,03/06/1992,0359388169,tranjane@example.com,"0 Nhật Quang Phạm, 737894",Tim mạch,11.29,Bà Dương Nguyễn,11/06/2026
+4082fcda-7580-44e9-9945-0186da018d29,Anh Trung Trần,777599116472,02/09/1995,0994649727,vujohn@example.net,"9 Ánh Lê, 389913",Huyết áp cao,8.3,Kim Văn Bùi,03/02/2026
+e651e3e1-3d84-4fc9-83f6-2136846d5a3b,Dũng Thị Mai,256227133711,28/12/1964,0896121234,dbui@example.net,"60 Nam Đặng, 414777",Tiểu đường,10.68,Trọng Trần,26/03/2026
+ceef9fa8-b9a5-44d0-8237-01f1bdacdc5e,Phương Tấn Hoàng,726220535189,20/09/1951,0361635230,zbui@example.com,"17 Cô Ánh Hoàng, 412848",Tim mạch,10.49,Nhật Trần,28/06/2026
+91c46efc-fcb8-46bb-a8c0-cbef57b936b0,Hạnh Hữu Nguyễn,601186609115,10/05/1992,0802931173,umai@example.net,"743 Chị Phương Vũ, 550268",Tiểu đường,10.63,Lâm Xuân Dương,01/01/2026
+5f8392d5-bb0c-4919-b30c-cff588a5fa0d,Ngọc Bùi,631975526364,29/09/1990,0999282207,uvu@example.org,"5 Vân Trần, 168458",Tiểu đường,7.85,Tú Nguyễn,24/03/2026
+567c5d44-862c-42fd-98ab-b2e785319f0f,Quý cô Vân Dương,886782889097,19/03/2008,0958526973,john99@example.com,"332 Khoa Đặng, 771425",Huyết áp cao,5.42,Quang Đức Trần,09/01/2026
+1bad52a8-a976-4c4d-8c47-2187fea35d37,Cô Lâm Vũ,448226317928,01/12/1965,0891486534,jane72@example.net,"046 Chị Thành Nguyễn, 853681",Tiểu đường,10.48,Trung Xuân Đặng,22/05/2026
+3322c68b-9be7-4aec-b2da-81f07f6bd3c6,Chị Nhật Vũ,254017602360,15/08/1961,0856342181,janemai@example.com,"7 Thảo Dương, 801520",Khỏe mạnh,4.02,Quý ông Bảo Phạm,14/01/2026
+41822509-e79f-4f3d-99ee-2c3bb93c4b0b,Phương Dương,003588515071,21/05/1969,0850973334,wvu@example.com,"11 Anh Dũng Dương, 752011",Huyết áp cao,6.3,Nhật Văn Đặng,27/05/2026
+6676cc75-6699-4af5-9d24-181c2ed087d4,Hải Vũ,411273307503,20/11/1993,0530505428,janehoang@example.org,"697 Cô Hạnh Trần, 979269",Khỏe mạnh,8.82,Nhật Bùi,09/06/2026
+42f90f92-1036-4a81-8bc4-d7ba70d0ebcb,Cô Chi Dương,668910196895,22/05/1973,0861343589,janenguyen@example.org,"890 Linh Dương, 887931",Tiểu đường,4.25,Ánh Phạm,24/06/2026
+8ced4707-3903-4b65-81c6-1eeb0ce3c8c8,Ánh Lê,082655108546,03/01/1969,0307806672,tranjohn@example.org,"0 Huy Hoàng, 749137",Tim mạch,9.09,Linh Phạm,07/02/2026
+57423882-f34a-4949-b4ca-0ad7abe5be96,Bác Quang Nguyễn,366368665094,23/09/1959,0971439310,rmai@example.net,"554 Chị Xuân Phạm, 878579",Tiểu đường,9.14,Cô Ánh Lê,05/02/2026
+6494dd5c-da29-4905-ae22-a70b1ee93260,Châu Văn Trần,201736645281,27/10/1987,0748081968,john83@example.com,"79 Bảo Phạm, 919023",Tiểu đường,10.42,Hà Lê,19/01/2026
+e1f85b33-9b2d-4a2a-99bd-6240a8535961,Chị Hải Dương,586485753216,31/12/2006,0500224827,johnhoang@example.com,"JohnQuận
+8 Thành Mai, 846454",Tim mạch,7.1,Chị Linh Nguyễn,09/05/2026
+ac20af11-ebd3-4927-9865-28e6afc5c20e,Cô Hà Lê,038238390138,07/03/1986,0550848605,jle@example.net,"8 Bà Khoa Hoàng, 155642",Tim mạch,9.26,Dương Đặng,16/05/2026
+aef2ab2f-495f-42fc-bbc8-c77e29330fc4,Thành Thị Đặng,697274404923,28/11/1985,0727809571,john18@example.net,"8 Linh Bùi, 506380",Tiểu đường,10.01,Dũng Trần,10/01/2026
+9edd2182-33fd-462d-8057-e470be6127a8,Quý ông Bảo Vũ,719451674314,25/05/1975,0913327430,jtran@example.com,"281 Ông Dũng Dương, 268746",Khỏe mạnh,11.08,Quý cô Dương Mai,25/03/2026
+27591ad4-0a39-4bf7-a7a1-58a0efffa2f4,Hồng Phạm,662785245987,16/01/1997,0960841614,hoangjohn@example.org,"3 Bác Trọng Vũ, 466375",Huyết áp cao,10.51,Minh Mai Nguyễn,01/03/2026
+c0ae0b1a-f347-4736-b7ec-07a64b27b079,Bà Lan Trần,068305419267,11/01/1968,0895732192,johnbui@example.net,"48 Cô Khoa Nguyễn, 410833",Huyết áp cao,11.37,Bác Trung Phạm,20/06/2026
+c5f833cf-f4ce-4477-b8bc-a9ac2ada62ce,Tú Hải Hoàng,957607240783,18/11/1950,0337549297,dangjane@example.net,"1 Xuân Dương, 176806",Tiểu đường,7.22,Hương Đặng,11/04/2026
+e9366a85-3a46-4be3-9255-a4de9330ba83,Lan Vũ,944190633849,04/06/1968,0937656292,zduong@example.com,"0 Nhật Phạm, 925115",Huyết áp cao,5.96,Mai Dương,20/02/2026
+65262474-61a4-41ff-b00b-8b43ed3b9d13,Chị Duyên Trần,081767023050,09/06/1974,0952332752,john29@example.com,"50 Hương Hoàng, 320256",Tiểu đường,9.9,Nhiên Mai,26/01/2026
+d5b211a9-9dec-4b83-b885-8f7e2f1a25a8,Anh Anh Đặng,056499696222,24/09/1948,0349795196,duongjohn@example.org,"1 Ngọc Hoàng, 234443",Tim mạch,7.34,Dũng Hoàng,13/01/2026
+735d88f3-7c61-46df-915a-6b4331891f48,Vi Nguyễn,768508910933,14/08/1946,0907830899,hoangjane@example.net,"6 Lan Đặng, 566991",Khỏe mạnh,11.08,Hạnh Trần,20/01/2026
+d77fbeeb-14fc-4a5d-9b4b-f377a542deb9,Quý ông Phúc Hoàng,539871716350,31/10/1949,0764271876,bbui@example.net,"3 Chị Chi Trần, 909652",Khỏe mạnh,5.81,Chị Linh Bùi,01/04/2026
+808e08d2-5d26-4b1b-a593-b659172e8c68,Nhật Trần,984580364719,25/05/1997,0587804140,janele@example.com,"7 Nhật Phú Nguyễn, 377198",Tiểu đường,10.76,Bảo Quang Bùi,04/04/2026
+783c91eb-635a-41f2-9c7a-f83dca9d2704,Ông Huy Vũ,106191978639,11/01/1943,0526487288,maijane@example.net,"91 Bà Vân Mai, 610511",Huyết áp cao,9.97,Xuân Dương,21/03/2026
+a4bae8bf-83b8-4a05-93bc-0dc63ae0acdb,Quý ông Nam Nguyễn,811826538559,19/02/1949,0741782279,duongjohn@example.com,"7 Bảo Hữu Phạm, 145240",Huyết áp cao,7.62,Quý cô Ánh Hoàng,08/01/2026
+2a955908-0e50-4fd8-a598-f38392803da2,Anh Hưng Phạm,487314467446,12/06/2005,0727235183,janehoang@example.com,"23 Khoa Xuân Phạm, 818894",Tim mạch,6.87,Duyên Dương,10/03/2026
+33cd1d56-043d-42db-9bcb-404c21d8b96a,Lan Nguyễn,628945548047,26/03/1970,0550780482,tranjane@example.com,"8 Kim Phú Hoàng, 655552",Tim mạch,11.73,Phúc Thị Nguyễn,05/03/2026
+c2f43c10-e869-407c-bdcb-fffccdfba4e9,Kim Đặng,064063072774,27/01/1954,0307815742,phamjohn@example.com,"30 Anh Nam Dương, 943356",Tiểu đường,9.17,Châu Nguyễn,28/01/2026
+42e4bf01-40ee-431d-95da-d216a6cdae3c,Hải Nguyễn,337751649948,11/08/1955,0922294097,johnvu@example.org,"588 Cô Duyên Vũ, 244775",Tim mạch,10.81,Bà Vi Hoàng,22/03/2026
+19abdc15-296b-47bf-b301-bb6cb3061300,Chị Ngọc Lê,949540927443,15/12/1993,0883265794,janele@example.com,"796 Quý cô Lan Lê, 139589",Tim mạch,7.36,Anh Phú Trần,11/01/2026
+a3ea21a2-2cde-4187-91fa-82a6c60b340c,Hải Đặng,133001238986,02/08/1997,0726159459,tranjohn@example.net,"2 Quý cô Kim Trần, 917546",Khỏe mạnh,9.4,Quý cô An Dương,16/04/2026
+b4209103-bca7-46eb-83ef-0f77848ac924,Lâm Tấn Nguyễn,246398339335,05/04/1956,0929175533,vujane@example.net,"JaneXã
+26 Khoa Dương, 456480",Khỏe mạnh,9.92,Thảo Lê,07/06/2026
+400945ce-932c-4ec9-8b1b-8effd02a6cbb,Trung Văn Đặng,540555144245,14/09/1991,0552019444,buijohn@example.com,"633 An Xuân Phạm, 197527",Tim mạch,11.08,Bà Duyên Phạm,10/04/2026
+5a81762a-5059-477b-b9ff-89d92db13deb,Cô Yến Dương,667099177960,03/12/1971,0770356752,john16@example.org,"952 Trung Bảo Vũ, 144316",Khỏe mạnh,7.67,Lâm Đức Hoàng,30/03/2026
+9313b3a7-e5a1-46e4-a188-6146fc40a3d4,Lâm Dương,091583615929,10/05/2007,0776868428,janeduong@example.org,"80 Khoa Thế Bùi, 643377",Khỏe mạnh,4.76,Cô Mai Trần,02/05/2026
+534fc96d-19ca-4c1b-94bc-f47a61223189,Quang Vũ,735281477569,16/07/1975,0535137342,janehoang@example.com,"63 Quý cô Nhật Phạm, 288627",Huyết áp cao,10.27,Thành Đặng,25/05/2026
+618192de-db37-4ca7-aea5-e3418e2ac3ff,Nhật Lê,712140465506,08/01/1970,0348443238,hoangjohn@example.org,"44 Nhật Xuân Phạm, 599687",Tiểu đường,5.29,Anh Quang Đặng,16/02/2026
+ee8d5daa-8eb7-4306-8f73-198e5c3d0d5f,Tùng Hoàng Mai,759140449798,21/07/1965,0560051667,johnpham@example.net,"55 Ông Quang Bùi, 762398",Tiểu đường,11.78,Khoa Hoàng,17/03/2026
+d9518f98-679f-4f42-9256-d7079cc05b67,Hạnh Hoàng,724576562850,30/07/1960,0997691468,john94@example.org,"59 Bác Vũ Bùi, 346024",Huyết áp cao,4.58,Khoa Phú Đặng,31/01/2026
+efd1b588-1054-42d5-9876-35761a5ed196,Nhật Dương,954033331365,29/09/1973,0594070363,buijane@example.org,"33 Cô Xuân Dương, 795781",Tiểu đường,5.5,Hạnh Đặng,25/06/2026
+8c6d768e-45bc-43ba-af52-d36e8a63b93c,Phương Bùi,778978444796,16/08/1978,0580835817,buijohn@example.com,"78 Nhiên Mai Nguyễn, 372427",Tiểu đường,3.76,Chị Kim Vũ,05/04/2026
+5808d790-22e4-4628-9913-057dc21f84fc,Ánh Nguyễn,247477907623,06/02/1936,0394008532,johnduong@example.com,"3 Thành Hoàng Phạm, 362035",Khỏe mạnh,4.92,Hải Hoàng,17/02/2026
+84408e98-3d53-4c43-a015-2b5b6c17e150,Quý ông Vũ Phạm,595134878100,16/07/1994,0957139438,janepham@example.org,"7 Anh Tùng Nguyễn, 152042",Khỏe mạnh,8.76,Bà Mai Nguyễn,20/02/2026
+ba23b07a-703c-4286-b717-14cd200291bb,Anh Trọng Dương,721302927661,29/06/1946,0765125448,janemai@example.com,"70 An Tấn Lê, 669578",Khỏe mạnh,7.9,Quý cô Phương Bùi,28/05/2026
+f97f4994-1f38-4f55-833a-c4d6d4085391,Tùng Quang Hoàng,610266320291,15/07/1953,0521927037,john22@example.com,"64 Phương Hữu Hoàng, 413328",Tiểu đường,11.26,Kim Đức Hoàng,05/06/2026
+3c6841d6-1ce8-412f-b928-7d2637c0f87a,Thành Trần,691809533587,26/06/1993,0957200410,gmai@example.org,"JohnHuyện
+271 Lâm Đức Hoàng, 472787",Tim mạch,11.2,Nhật Đức Lê,11/02/2026
+a50784cb-c9df-401e-8ef0-0de1fb4f1972,Cô Vân Lê,654735950951,23/10/1985,0332738539,khoang@example.com,"7 Vi Nguyễn, 971733",Huyết áp cao,11.49,Bác Phúc Dương,22/03/2026
+5dfb1922-8aa6-4006-836a-db9dd1c56a00,Nam Phạm,788665454212,19/01/1989,0891280474,ltran@example.com,"8 Bà An Vũ, 772036",Tiểu đường,3.73,Ngọc Đặng,29/04/2026
+2138e2e6-f013-4170-95cf-3b4c0b34fc84,Quang Thế Lê,095033269592,04/12/1970,0969404263,jane84@example.com,"539 Kim Bùi, 939930",Khỏe mạnh,4.46,An Trí Mai,14/05/2026
+5e7b4866-d270-4470-aa7b-e8b1e3f342a8,Hoàng Tấn Dương,296271686478,24/11/1954,0724799071,ule@example.com,"386 Phương Bảo Lê, 704570",Tim mạch,8.64,Châu Tấn Trần,31/01/2026
+81338bdc-66cc-4376-8cca-89632e2e77a4,Anh Nhiên Vũ,031430597688,17/05/2001,0978933679,janetran@example.net,"8 Bà Linh Nguyễn, 516379",Huyết áp cao,9.74,Bà Hải Bùi,26/06/2026
+2294fa0a-8482-4c08-842c-65ad9883e9b1,Cô Kim Đặng,866797752368,10/05/2007,0725026050,jane64@example.com,"075 Cô Lan Mai, 368691",Tim mạch,8.05,Châu Trần,13/03/2026
+13c37b5d-bbf8-4a91-b7a9-f824eafa4d5b,Chị Thảo Nguyễn,657928673519,09/10/1995,0818427646,john81@example.net,"055 Quý cô Xuân Phạm, 419588",Huyết áp cao,8.01,Duyên Lê,12/04/2026
+388629ff-b2a0-4778-809d-644453ab3cce,Vân Trần,282019829803,19/05/2006,0910950419,zdang@example.com,"517 Vân Đặng, 236708",Khỏe mạnh,10.66,Lâm Mai Bảo Nguyễn,29/03/2026
+8fa8ae34-3233-4053-9242-ba54a6f9c0e1,Chị Hải Hoàng,755203876294,13/03/1992,0803004031,johnle@example.com,"59 Hồng Dương, 252901",Tim mạch,4.71,Khoa Hải Bùi,04/05/2026
+da4ec04c-ba7e-4b86-81fa-d75327ef0a4b,Châu Mai Bảo Vũ,344202989086,27/03/1953,0320840226,qmai@example.net,"77 Anh Minh Trần, 606489",Khỏe mạnh,5.73,Bà Ánh Lê,13/06/2026
+2b9a118e-4165-464c-8b21-a30886dc4e34,Huy Dương,447733228997,07/02/1993,0735041419,vtran@example.net,"5 An Phạm, 633243",Tiểu đường,6.95,Quý ông Trung Hoàng,06/06/2026
+32e97c2d-2fb9-4ccf-9688-85c288145bde,Quý cô Dương Vũ,787594980110,27/10/2002,0517126887,tvu@example.org,"5 Khoa Vũ, 370196",Khỏe mạnh,10.45,Bảo Hoàng Nguyễn,28/01/2026
+23238416-a82c-4e18-a491-982be5ad481d,Hạnh Xuân Bùi,121868015277,04/07/1973,0538212848,ele@example.net,"5 Minh Mai, 424008",Tim mạch,8.5,Cô Vân Phạm,15/06/2026
+88702ae7-8ead-4a9a-915c-42cd51476e86,Quý cô Hạnh Nguyễn,381481090614,12/10/1996,0889701951,johnhoang@example.com,"42 Hưng Đặng, 694587",Khỏe mạnh,11.1,Ông Phúc Vũ,06/03/2026
+22538040-7a02-4a6d-87a2-b171b02a06ee,Chị Ngọc Đặng,284966938933,15/05/1971,0744221770,dhoang@example.com,"63 Quý ông Huy Vũ, 440677",Huyết áp cao,4.41,Chị Phương Đặng,20/05/2026
+61603399-d307-4198-bc3e-b4029ba14c35,Bà Lâm Trần,280711000800,22/06/1943,0798745797,jane63@example.net,"6 Bảo Hữu Vũ, 911259",Khỏe mạnh,7.45,Kim Phú Đặng,18/03/2026
+b0a0c1cd-0df6-4527-ab45-bc389cf65e33,Cô Hạnh Mai,997990260799,04/02/1942,0969606241,john61@example.net,"279 Thành Lê, 780081",Huyết áp cao,6.14,Ông Châu Bùi,08/05/2026
+8618e40d-15d6-4658-9ce9-dbbca25291f3,Nhật Hoàng,304882002167,02/09/1975,0591479834,johnbui@example.net,"220 Lâm Lê, 289473",Huyết áp cao,7.34,Quý cô Thành Mai,01/01/2026
+75699aef-0320-4c4e-80cb-e188c3f0fac3,Hạnh Vũ,109805645489,17/11/1979,0963947483,xnguyen@example.org,"71 Trọng Phú Dương, 157738",Tiểu đường,6.63,Kim Đức Hoàng,01/05/2026
+54c3b22e-4c66-4a4d-9a70-ea8ad6881d3e,Thành Hải Dương,647995705244,06/12/1965,0833314660,wdang@example.com,"95 Vũ Bảo Đặng, 960109",Tiểu đường,6.68,Phương Mai Bảo Dương,12/01/2026

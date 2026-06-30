@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /home/lnmq/code/AI/Day24-Track02-Lab-Assignment/medviet-governance/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/lnmq/code/AI/Day24-Track02-Lab-Assignment/medviet-governance
+plugins: Faker-40.23.0, anyio-4.14.1
+collecting ... collected 14 items
+
+tests/test_pii.py::TestPIIDetection::test_cccd_detected PASSED           [  7%]
+tests/test_pii.py::TestPIIDetection::test_phone_detected PASSED          [ 14%]
+tests/test_pii.py::TestPIIDetection::test_email_detected PASSED          [ 21%]
+tests/test_pii.py::TestPIIDetection::test_detection_rate_above_95_percent PASSED [ 28%]
+tests/test_pii.py::TestAnonymization::test_pii_not_in_output PASSED      [ 35%]
+tests/test_pii.py::TestAnonymization::test_non_pii_columns_unchanged PASSED [ 42%]
+tests/test_rbac.py::TestRBACAPI::test_health_no_auth PASSED              [ 50%]
+tests/test_rbac.py::TestRBACAPI::test_raw_patients_admin_allowed PASSED  [ 57%]
+tests/test_rbac.py::TestRBACAPI::test_raw_patients_ml_engineer_denied PASSED [ 64%]
+tests/test_rbac.py::TestRBACAPI::test_anonymized_ml_engineer_allowed PASSED [ 71%]
+tests/test_rbac.py::TestRBACAPI::test_aggregated_data_analyst_allowed PASSED [ 78%]
+tests/test_rbac.py::TestRBACAPI::test_delete_admin_allowed PASSED        [ 85%]
+tests/test_rbac.py::TestRBACAPI::test_delete_ml_engineer_denied PASSED   [ 92%]
+tests/test_rbac.py::TestRBACAPI::test_missing_token_401 PASSED           [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /home/lnmq/code/AI/Day24-Track02-Lab-Assignment/medviet-governance/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 14 passed, 1 warning in 2.72s =========================

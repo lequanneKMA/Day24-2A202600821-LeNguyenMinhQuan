@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.vault_key
+reports/.vault_key_test
+data/raw/patients_raw.csv
+.pytest_cache/
+great_expectations/

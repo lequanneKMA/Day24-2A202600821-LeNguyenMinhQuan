@@ -1,0 +1,14 @@
+# Security Audit Report — Lab 24
+Generated: 2026-06-30T21:37:38+07:00
+
+## pytest: ======================== 14 passed, 1 warning in 2.72s =========================
+## bandit: reports/bandit_report.json
+## trufflehog substitute: reports/trufflehog_report.txt
+## git-secrets substitute: reports/git_secrets_test.txt (exit=1)
+
+git-secrets pattern check: BLOCKED fake credential
+Matched patterns: ['secret_key\\s*=\\s*["\\\'][^"\\\']+["\\\']', 'AWS_SECRET_KEY\\s*=\\s*["\\\'][^"\\\']+["\\\']']
+
+TruffleHog-style scan (only-verified substitute)
+Scanned: src, tests, policies
+No verified secrets found in scanned source files.
